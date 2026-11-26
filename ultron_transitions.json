@@ -1,0 +1,16 @@
+{
+    "audio_control": {
+        "brainstorming": 1
+    },
+    "brainstorming": {
+        "idle": 5
+    },
+    "idle": {
+        "brainstorming": 10,
+        "comms_pipeline": 1,
+        "vision_capture": 1
+    },
+    "comms_pipeline": {
+        "idle": 2
+    }
+}
